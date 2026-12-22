@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "blockoutline",
+  "version": "${version}",
+  "name": "Block Outline",
+  "description": "Client-side block outlines visible through walls.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.blockoutline.BlockOutlineClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
