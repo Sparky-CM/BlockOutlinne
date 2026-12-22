@@ -27,7 +27,7 @@ import java.util.List;
 import java.util.Set;
 
 public class BlockOutlineClient implements ClientModInitializer {
-    private static final int CHUNK_RADIUS = 4;
+    private static final int CHUNK_RADIUS = 16;
     private static final int MAX_MATCHES = 2000;
     private static final int RESCAN_TICKS = 20;
     private static final int POSITION_COLOR = 0xFF00FFFF; // ARGB cyan
